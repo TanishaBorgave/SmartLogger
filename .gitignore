@@ -20,6 +20,7 @@ data/*.sqlite3
 # Generated files
 *.log
 .DS_Store
+data/rca_results.json
 
 # IDE
 .vscode/
