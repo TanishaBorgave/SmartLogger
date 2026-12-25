@@ -374,7 +374,7 @@ if __name__ == "__main__":
 
     logs, ground_truth = generate_full_timeline()
 
-    with open("raw_logs.txt", "w") as file:
+    with open("raw_logs copy.txt", "w") as file:
         for log in logs:
             file.write(format_log(log) + "\n")
 

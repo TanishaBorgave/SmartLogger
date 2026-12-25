@@ -9,7 +9,6 @@ from detector import run_detection
 
 
 load_dotenv()
-
 client = OpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
     api_key=os.getenv("NVIDIA_API_KEY")
@@ -200,6 +199,12 @@ if __name__ == "__main__":
         )
 
         prompt = build_prompt(context)
+
+        print("\n" + "=" * 80)
+        print("CONTEXT SENT TO LLM")
+        print("=" * 80)
+        print(prompt)
+        print("=" * 80)
 
         rca_result = generate_rca(prompt)
 

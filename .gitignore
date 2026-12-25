@@ -1,6 +1,30 @@
+# Virtual environment
 smartlog_env/
+venv/
+.venv/
+
+# Python cache
 __pycache__/
-*.pyc
-data/*.db
-.DS_Store
+*.py[cod]
+*.egg-info/
+
+# Environment variables
 .env
+.env.*
+
+# Database files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Generated files
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage

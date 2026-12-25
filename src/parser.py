@@ -52,7 +52,7 @@ if __name__ == "__main__":
     none_count = 0
     total_count = 0
 
-    with open("raw_logs.txt", "r") as file:
+    with open("raw_logs copy.txt", "r") as file:
 
         for line in file:
 
